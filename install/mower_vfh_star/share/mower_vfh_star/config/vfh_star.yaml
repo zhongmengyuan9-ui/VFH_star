@@ -1,0 +1,75 @@
+vfh_star_node:
+  ros__parameters:
+    use_sim_time: true
+
+    scan_topic: /scan
+    odom_topic: /odom
+    goal_topic: /goal_pose
+    cmd_vel_topic: /cmd_vel
+    marker_topic: /vfh_star/markers
+    planned_path_topic: /vfh_star/planned_path
+
+    robot_radius: 0.30
+    safety_margin: 0.06
+    laser_x_offset: 0.12
+    laser_y_offset: 0.0
+
+    sector_count: 72
+    # Lower threshold + lower distance power makes obstacles enter the blocked
+    # histogram earlier instead of only near the robot.
+    histogram_threshold: 0.32
+    histogram_distance_power: 0.70
+    min_valley_width: 3
+    influence_distance: 3.2
+    laser_min_range: 0.20
+    max_candidates_per_level: 12
+
+    # VFH* forward search: move a short step, but collision-check a longer
+    # horizon, so the selected valley changes before entering the stop zone.
+    lookahead_depth: 3
+    lookahead_step_distance: 0.35
+    trajectory_check_distance: 1.35
+    lookahead_discount: 0.65
+    max_forward_candidate_angle: 1.60
+    min_progress_step: 0.01
+    progress_soft_penalty: 4.0
+    critical_clearance_margin: 0.06
+
+    weight_target: 5.5
+    weight_smooth: 2.8
+    weight_obstacle: 1.3
+    weight_path_obstacle: 2.8
+    weight_reverse: 4.0
+    weight_turn: 0.8
+    weight_progress: 2.0
+
+    control_frequency: 20.0
+    max_linear_velocity: 0.24
+    min_linear_velocity: 0.0
+    max_angular_velocity: 0.75
+    angular_gain: 1.30
+    goal_align_angular_gain: 1.20
+    heading_slowdown_angle: 0.65
+    goal_tolerance: 0.25
+    goal_angle_tolerance: 0.12
+    slow_down_distance: 1.00
+
+    # These distances are intentionally larger than the previous 0.70 m / 0.24 m.
+    # avoidance_distance is used by the path cost horizon; front_slow_distance
+    # limits speed earlier while the search chooses a side valley.
+    avoidance_distance: 1.65
+    avoidance_clearance: 0.35
+    front_slow_distance: 1.55
+    stop_distance: 0.45
+    front_stop_angle: 0.45
+    front_avoidance_angle: 0.75
+    escape_angular_velocity: 0.38
+
+    # Anti-oscillation parameters.
+    heading_deadband: 0.05
+    selected_angle_filter_gain: 0.25
+    angular_velocity_filter_gain: 0.35
+    linear_velocity_filter_gain: 0.45
+    direction_switch_penalty: 0.80
+
+    publish_markers: true

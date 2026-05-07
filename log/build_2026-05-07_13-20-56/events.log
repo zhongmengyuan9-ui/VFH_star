@@ -1,0 +1,559 @@
+[0.000000] (-) TimerEvent: {}
+[0.000382] (mower_description) JobQueued: {'identifier': 'mower_description', 'dependencies': OrderedDict()}
+[0.000628] (mower_vfh_star) JobQueued: {'identifier': 'mower_vfh_star', 'dependencies': OrderedDict()}
+[0.000658] (mower_description) JobStarted: {'identifier': 'mower_description'}
+[0.004699] (mower_vfh_star) JobStarted: {'identifier': 'mower_vfh_star'}
+[0.007762] (mower_description) JobProgress: {'identifier': 'mower_description', 'progress': 'cmake'}
+[0.008182] (mower_description) Command: {'cmd': ['/usr/bin/cmake', '/home/q/Algorithm_research/VFH_star_ws/src/mower_description', '-DCMAKE_INSTALL_PREFIX=/home/q/Algorithm_research/VFH_star_ws/install/mower_description'], 'cwd': '/home/q/Algorithm_research/VFH_star_ws/build/mower_description', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'q'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/q'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2990'), ('BUNDLED_DEBUGPY_PATH', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'q'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'q'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/q/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/q/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/q/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/HF-N-L-001687:@/tmp/.ICE-unix/2990,unix/HF-N-L-001687:/tmp/.ICE-unix/2990'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e71bff1c_0cb2_4107_b683_8e91465ed3b2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5ce1918c7185fe86.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/q/.config/Code/User/workspaceStorage/34ab76f715a089c2f6dccacaa7a3c971/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c749aba638.sock'), ('GNOME_TERMINAL_SERVICE', ':1.274'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '27'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/q/Algorithm_research/VFH_star_ws/build/mower_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.010762] (mower_vfh_star) JobProgress: {'identifier': 'mower_vfh_star', 'progress': 'cmake'}
+[0.011175] (mower_vfh_star) Command: {'cmd': ['/usr/bin/cmake', '/home/q/Algorithm_research/VFH_star_ws/src/mower_vfh_star', '-DCMAKE_INSTALL_PREFIX=/home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star'], 'cwd': '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'q'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/q'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2990'), ('BUNDLED_DEBUGPY_PATH', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'q'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'q'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/q/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/q/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/q/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/HF-N-L-001687:@/tmp/.ICE-unix/2990,unix/HF-N-L-001687:/tmp/.ICE-unix/2990'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e71bff1c_0cb2_4107_b683_8e91465ed3b2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5ce1918c7185fe86.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/q/.config/Code/User/workspaceStorage/34ab76f715a089c2f6dccacaa7a3c971/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c749aba638.sock'), ('GNOME_TERMINAL_SERVICE', ':1.274'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '27'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099886] (-) TimerEvent: {}
+[0.183404] (mower_vfh_star) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.189277] (mower_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199988] (-) TimerEvent: {}
+[0.300312] (-) TimerEvent: {}
+[0.350780] (mower_vfh_star) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.357203] (mower_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.363219] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.364740] (mower_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.400423] (-) TimerEvent: {}
+[0.500758] (-) TimerEvent: {}
+[0.546771] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.547284] (mower_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.555037] (mower_vfh_star) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.555423] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.555896] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.556068] (mower_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.556309] (mower_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.556607] (mower_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.560235] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.560602] (mower_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600845] (-) TimerEvent: {}
+[0.701091] (-) TimerEvent: {}
+[0.751685] (mower_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.752820] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.766020] (mower_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.766457] (mower_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.766978] (mower_vfh_star) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.767110] (mower_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.767443] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.768078] (mower_vfh_star) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.773107] (mower_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.774325] (mower_vfh_star) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.801197] (-) TimerEvent: {}
+[0.901444] (-) TimerEvent: {}
+[0.926691] (mower_vfh_star) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.931389] (mower_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.001563] (-) TimerEvent: {}
+[1.048543] (mower_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[1.048721] (mower_vfh_star) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.101653] (-) TimerEvent: {}
+[1.110292] (mower_vfh_star) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.110781] (mower_description) StdoutLine: {'line': b'-- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)\n'}
+[1.112854] (mower_description) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[1.116391] (mower_vfh_star) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.128421] (mower_vfh_star) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.143734] (mower_description) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.145668] (mower_vfh_star) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.149333] (mower_description) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.159318] (mower_description) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.167441] (mower_vfh_star) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.171496] (mower_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.186002] (mower_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.201737] (-) TimerEvent: {}
+[1.233984] (mower_description) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.234170] (mower_vfh_star) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.239638] (mower_vfh_star) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.239807] (mower_description) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.274523] (mower_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.301854] (-) TimerEvent: {}
+[1.336561] (mower_description) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.342111] (mower_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.343171] (mower_vfh_star) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.355953] (mower_description) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.359661] (mower_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.368155] (mower_vfh_star) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.368666] (mower_description) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.378699] (mower_description) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.393083] (mower_description) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.401938] (-) TimerEvent: {}
+[1.411614] (mower_vfh_star) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.420128] (mower_vfh_star) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.502031] (-) TimerEvent: {}
+[1.581303] (mower_description) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.581477] (mower_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.582796] (mower_vfh_star) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.583234] (mower_vfh_star) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.602120] (-) TimerEvent: {}
+[1.702366] (-) TimerEvent: {}
+[1.768987] (mower_vfh_star) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.769586] (mower_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.770278] (mower_vfh_star) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.770817] (mower_description) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.802481] (-) TimerEvent: {}
+[1.841152] (mower_vfh_star) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.851283] (mower_description) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") \n'}
+[1.852078] (mower_description) StdoutLine: {'line': b"-- Checking for module 'bullet>=2.82'\n"}
+[1.867037] (mower_description) StdoutLine: {'line': b'--   Found bullet, version 3.05\n'}
+[1.881249] (mower_vfh_star) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.902569] (-) TimerEvent: {}
+[1.903486] (mower_vfh_star) StdoutLine: {'line': b'-- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)\n'}
+[1.986552] (mower_description) StdoutLine: {'line': b'-- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") \n'}
+[2.002688] (-) TimerEvent: {}
+[2.021224] (mower_vfh_star) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.031100] (mower_vfh_star) StdoutLine: {'line': b'-- Generating done\n'}
+[2.038588] (mower_vfh_star) StdoutLine: {'line': b'-- Build files have been written to: /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star\n'}
+[2.044993] (mower_vfh_star) CommandEnded: {'returncode': 0}
+[2.045501] (mower_vfh_star) JobProgress: {'identifier': 'mower_vfh_star', 'progress': 'build'}
+[2.046387] (mower_vfh_star) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star', '--', '-j24', '-l24'], 'cwd': '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'q'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/q'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2990'), ('BUNDLED_DEBUGPY_PATH', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'q'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'q'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/q/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/q/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/q/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/HF-N-L-001687:@/tmp/.ICE-unix/2990,unix/HF-N-L-001687:/tmp/.ICE-unix/2990'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e71bff1c_0cb2_4107_b683_8e91465ed3b2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5ce1918c7185fe86.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/q/.config/Code/User/workspaceStorage/34ab76f715a089c2f6dccacaa7a3c971/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c749aba638.sock'), ('GNOME_TERMINAL_SERVICE', ':1.274'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '27'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[2.047251] (mower_description) StdoutLine: {'line': b'-- Found assimp: /usr/include (found version "5.2.0") \n'}
+[2.067644] (mower_description) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[2.102805] (-) TimerEvent: {}
+[2.105592] (mower_description) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time \n'}
+[2.106982] (mower_vfh_star) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/vfh_star_node.dir/src/vfh_star_node.cpp.o\x1b[0m\n'}
+[2.122342] (mower_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[2.129976] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.142148] (mower_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[2.145057] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[2.145509] (mower_description) StdoutLine: {'line': b'-- OGRE_PREFIX_WATCH changed.\n'}
+[2.152137] (mower_description) StdoutLine: {'line': b"-- Checking for module 'OGRE'\n"}
+[2.167570] (mower_description) StdoutLine: {'line': b'--   Found OGRE, version 1.9.0\n'}
+[2.203004] (-) TimerEvent: {}
+[2.203897] (mower_description) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[2.212137] (mower_description) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[2.223872] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[2.228981] (mower_description) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[2.229137] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[2.232238] (mower_description) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[2.232363] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[2.235460] (mower_description) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[2.235688] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[2.238861] (mower_description) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[2.238996] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[2.241993] (mower_description) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[2.242148] (mower_description) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[2.245088] (mower_description) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[2.303101] (-) TimerEvent: {}
+[2.314457] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.317190] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[2.317685] (mower_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[2.333997] (mower_description) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[2.343966] (mower_description) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[2.348568] (mower_description) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[2.366015] (mower_description) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[2.403205] (-) TimerEvent: {}
+[2.410422] (mower_description) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[2.417690] (mower_description) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[2.432584] (mower_description) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[2.467864] (mower_description) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[2.470883] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.471345] (mower_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[2.488556] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.494489] (mower_description) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[2.503284] (-) TimerEvent: {}
+[2.510755] (mower_description) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[2.550978] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.554441] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.555137] (mower_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[2.555660] (mower_description) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.556939] (mower_description) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.558667] (mower_description) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[2.573620] (mower_description) StdoutLine: {'line': b'-- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") \n'}
+[2.574707] (mower_description) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[2.577097] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[2.577654] (mower_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[2.577943] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.581230] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[2.581698] (mower_description) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[2.603401] (-) TimerEvent: {}
+[2.667476] (mower_description) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[2.677561] (mower_description) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[2.693393] (mower_description) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[2.703518] (-) TimerEvent: {}
+[2.733344] (mower_description) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[2.740981] (mower_description) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[2.756595] (mower_description) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[2.795090] (mower_description) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[2.795676] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.796264] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.796769] (mower_description) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.802281] (mower_description) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[2.802469] (mower_description) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[2.803598] (-) TimerEvent: {}
+[2.819318] (mower_description) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[2.860576] (mower_description) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.903697] (-) TimerEvent: {}
+[3.003988] (-) TimerEvent: {}
+[3.104295] (-) TimerEvent: {}
+[3.196623] (mower_description) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[3.204374] (-) TimerEvent: {}
+[3.304621] (-) TimerEvent: {}
+[3.404890] (-) TimerEvent: {}
+[3.505209] (-) TimerEvent: {}
+[3.605480] (-) TimerEvent: {}
+[3.683197] (mower_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.705583] (-) TimerEvent: {}
+[3.805883] (-) TimerEvent: {}
+[3.855921] (mower_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.880925] (mower_description) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[3.883517] (mower_description) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.905975] (-) TimerEvent: {}
+[3.908441] (mower_description) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.908613] (mower_description) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.908708] (mower_description) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.908788] (mower_description) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.927335] (mower_description) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[4.006060] (-) TimerEvent: {}
+[4.086068] (mower_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[4.106171] (-) TimerEvent: {}
+[4.122996] (mower_description) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.123884] (mower_description) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.124830] (mower_description) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.127666] (mower_description) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.134968] (mower_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.180795] (mower_description) StdoutLine: {'line': b'-- Generating done\n'}
+[4.206273] (-) TimerEvent: {}
+[4.210382] (mower_description) StdoutLine: {'line': b'-- Build files have been written to: /home/q/Algorithm_research/VFH_star_ws/build/mower_description\n'}
+[4.222160] (mower_description) CommandEnded: {'returncode': 0}
+[4.222837] (mower_description) JobProgress: {'identifier': 'mower_description', 'progress': 'build'}
+[4.223229] (mower_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/q/Algorithm_research/VFH_star_ws/build/mower_description', '--', '-j24', '-l24'], 'cwd': '/home/q/Algorithm_research/VFH_star_ws/build/mower_description', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'q'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/q'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2990'), ('BUNDLED_DEBUGPY_PATH', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'q'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'q'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/q/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/q/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/q/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/HF-N-L-001687:@/tmp/.ICE-unix/2990,unix/HF-N-L-001687:/tmp/.ICE-unix/2990'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e71bff1c_0cb2_4107_b683_8e91465ed3b2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5ce1918c7185fe86.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/q/.config/Code/User/workspaceStorage/34ab76f715a089c2f6dccacaa7a3c971/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c749aba638.sock'), ('GNOME_TERMINAL_SERVICE', ':1.274'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '27'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/q/Algorithm_research/VFH_star_ws/build/mower_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.273782] (mower_description) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[4.282667] (mower_description) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[4.286515] (mower_description) StdoutLine: {'line': b'[  9%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[4.293063] (mower_description) StdoutLine: {'line': b'[  9%] Built target ament_cmake_python_copy_mower_description\n'}
+[4.306376] (-) TimerEvent: {}
+[4.406582] (-) TimerEvent: {}
+[4.504428] (mower_description) StdoutLine: {'line': b'[  9%] Built target mower_description__rs\n'}
+[4.506656] (-) TimerEvent: {}
+[4.531239] (mower_description) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/mower_description__rosidl_generator_c.dir/rosidl_generator_c/mower_description/srv/detail/cutting_motor_control__functions.c.o\x1b[0m\n'}
+[4.551797] (mower_description) StdoutLine: {'line': b'running egg_info\n'}
+[4.552175] (mower_description) StdoutLine: {'line': b'creating mower_description.egg-info\n'}
+[4.552319] (mower_description) StdoutLine: {'line': b'writing mower_description.egg-info/PKG-INFO\n'}
+[4.552472] (mower_description) StdoutLine: {'line': b'writing dependency_links to mower_description.egg-info/dependency_links.txt\n'}
+[4.552600] (mower_description) StdoutLine: {'line': b'writing top-level names to mower_description.egg-info/top_level.txt\n'}
+[4.552754] (mower_description) StdoutLine: {'line': b"writing manifest file 'mower_description.egg-info/SOURCES.txt'\n"}
+[4.554465] (mower_description) StdoutLine: {'line': b"reading manifest file 'mower_description.egg-info/SOURCES.txt'\n"}
+[4.555129] (mower_description) StdoutLine: {'line': b"writing manifest file 'mower_description.egg-info/SOURCES.txt'\n"}
+[4.564056] (mower_description) StdoutLine: {'line': b'[ 12%] Built target mower_description__cpp\n'}
+[4.576424] (mower_description) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.576747] (mower_description) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.576807] (mower_description) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.579626] (mower_description) StdoutLine: {'line': b'[ 21%] Built target ament_cmake_python_build_mower_description_egg\n'}
+[4.606745] (-) TimerEvent: {}
+[4.640564] (mower_description) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking C shared library libmower_description__rosidl_generator_c.so\x1b[0m\n'}
+[4.686950] (mower_description) StdoutLine: {'line': b'[ 25%] Built target mower_description__rosidl_generator_c\n'}
+[4.700024] (mower_description) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[4.700211] (mower_description) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.700454] (mower_description) StdoutLine: {'line': b'[ 34%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.706864] (-) TimerEvent: {}
+[4.797282] (mower_description) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/mower_description__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mower_description/srv/cutting_motor_control__type_support.cpp.o\x1b[0m\n'}
+[4.799282] (mower_description) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/mower_description__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mower_description/srv/detail/cutting_motor_control__type_support.cpp.o\x1b[0m\n'}
+[4.806906] (-) TimerEvent: {}
+[4.817546] (mower_description) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/mower_description__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mower_description/srv/detail/dds_fastrtps/cutting_motor_control__type_support.cpp.o\x1b[0m\n'}
+[4.907005] (-) TimerEvent: {}
+[4.911001] (mower_description) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/mower_description__rosidl_typesupport_c.dir/rosidl_typesupport_c/mower_description/srv/cutting_motor_control__type_support.cpp.o\x1b[0m\n'}
+[4.932797] (mower_description) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/mower_description__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mower_description/srv/detail/cutting_motor_control__type_support.c.o\x1b[0m\n'}
+[4.954611] (mower_description) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/mower_description__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mower_description/srv/detail/cutting_motor_control__type_support_c.cpp.o\x1b[0m\n'}
+[5.007093] (-) TimerEvent: {}
+[5.030759] (mower_description) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking C shared library libmower_description__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[5.059673] (mower_description) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX shared library libmower_description__rosidl_typesupport_c.so\x1b[0m\n'}
+[5.074470] (mower_description) StdoutLine: {'line': b'[ 59%] Built target mower_description__rosidl_typesupport_introspection_c\n'}
+[5.107204] (-) TimerEvent: {}
+[5.108538] (mower_description) StdoutLine: {'line': b'[ 59%] Built target mower_description__rosidl_typesupport_c\n'}
+[5.140206] (mower_description) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libmower_description__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[5.182169] (mower_description) StdoutLine: {'line': b'[ 62%] Built target mower_description__rosidl_typesupport_cpp\n'}
+[5.185353] (mower_description) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libmower_description__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.207311] (-) TimerEvent: {}
+[5.238135] (mower_description) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libmower_description__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.249062] (mower_description) StdoutLine: {'line': b'[ 68%] Built target mower_description__rosidl_typesupport_introspection_cpp\n'}
+[5.294998] (mower_description) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libmower_description__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[5.302451] (mower_description) StdoutLine: {'line': b'[ 71%] Built target mower_description__rosidl_typesupport_fastrtps_cpp\n'}
+[5.307420] (-) TimerEvent: {}
+[5.357560] (mower_description) StdoutLine: {'line': b'[ 71%] Built target mower_description__rosidl_typesupport_fastrtps_c\n'}
+[5.380021] (mower_description) StdoutLine: {'line': b'[ 71%] Built target mower_description\n'}
+[5.407361] (mower_description) StdoutLine: {'line': b'[ 75%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[5.407509] (-) TimerEvent: {}
+[5.507716] (-) TimerEvent: {}
+[5.607940] (-) TimerEvent: {}
+[5.694001] (mower_description) StdoutLine: {'line': b'[ 75%] Built target mower_description__py\n'}
+[5.708035] (-) TimerEvent: {}
+[5.716916] (mower_description) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object CMakeFiles/mower_description__rosidl_generator_py.dir/rosidl_generator_py/mower_description/srv/_cutting_motor_control_s.c.o\x1b[0m\n'}
+[5.808149] (-) TimerEvent: {}
+[5.904256] (mower_description) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mower_description/libmower_description__rosidl_generator_py.so\x1b[0m\n'}
+[5.908245] (-) TimerEvent: {}
+[5.955692] (mower_description) StdoutLine: {'line': b'[ 81%] Built target mower_description__rosidl_generator_py\n'}
+[5.978123] (mower_description) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/mower_description__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/mower_description/_mower_description_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[5.978330] (mower_description) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/mower_description__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/mower_description/_mower_description_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[5.978513] (mower_description) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/mower_description__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/mower_description/_mower_description_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.008346] (-) TimerEvent: {}
+[6.108677] (-) TimerEvent: {}
+[6.168162] (mower_description) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mower_description/mower_description_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.168364] (mower_description) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mower_description/mower_description_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.172199] (mower_description) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/mower_description/mower_description_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.208762] (-) TimerEvent: {}
+[6.217182] (mower_description) StdoutLine: {'line': b'[100%] Built target mower_description__rosidl_typesupport_c__pyext\n'}
+[6.217416] (mower_description) StdoutLine: {'line': b'[100%] Built target mower_description__rosidl_typesupport_introspection_c__pyext\n'}
+[6.218946] (mower_description) StdoutLine: {'line': b'[100%] Built target mower_description__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.233811] (mower_description) CommandEnded: {'returncode': 0}
+[6.235276] (mower_description) JobProgress: {'identifier': 'mower_description', 'progress': 'install'}
+[6.245297] (mower_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/q/Algorithm_research/VFH_star_ws/build/mower_description'], 'cwd': '/home/q/Algorithm_research/VFH_star_ws/build/mower_description', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'q'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/q'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2990'), ('BUNDLED_DEBUGPY_PATH', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'q'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'q'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/q/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/q/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/q/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/HF-N-L-001687:@/tmp/.ICE-unix/2990,unix/HF-N-L-001687:/tmp/.ICE-unix/2990'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e71bff1c_0cb2_4107_b683_8e91465ed3b2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5ce1918c7185fe86.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/q/.config/Code/User/workspaceStorage/34ab76f715a089c2f6dccacaa7a3c971/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c749aba638.sock'), ('GNOME_TERMINAL_SERVICE', ':1.274'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '27'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/q/Algorithm_research/VFH_star_ws/build/mower_description'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.255607] (mower_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.255781] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/ament_index/resource_index/rosidl_interfaces/mower_description\n'}
+[6.256069] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description\n'}
+[6.256162] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg\n'}
+[6.256240] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.256483] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv\n'}
+[6.256549] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/cutting_motor_control.h\n'}
+[6.256805] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail\n'}
+[6.256926] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__functions.c\n'}
+[6.257167] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__struct.h\n'}
+[6.257437] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__type_support.h\n'}
+[6.257671] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__functions.h\n'}
+[6.258126] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/library_path.sh\n'}
+[6.258349] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/library_path.dsv\n'}
+[6.258631] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_generator_c.so\n'}
+[6.259653] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_generator_c.so" to ""\n'}
+[6.259737] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description\n'}
+[6.259792] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg\n'}
+[6.259870] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.260026] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv\n'}
+[6.260097] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail\n'}
+[6.260166] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__rosidl_typesupport_fastrtps_c.h\n'}
+[6.260426] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_fastrtps_c.so\n'}
+[6.261527] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[6.261631] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description\n'}
+[6.261675] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg\n'}
+[6.261710] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.261848] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv\n'}
+[6.261922] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail\n'}
+[6.261983] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__struct.hpp\n'}
+[6.262140] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__builder.hpp\n'}
+[6.262353] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__traits.hpp\n'}
+[6.262819] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__type_support.hpp\n'}
+[6.263026] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/cutting_motor_control.hpp\n'}
+[6.263208] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description\n'}
+[6.263268] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg\n'}
+[6.263322] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.263446] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv\n'}
+[6.263524] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail\n'}
+[6.263590] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/dds_fastrtps\n'}
+[6.263628] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.263800] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.264624] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[6.264713] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description\n'}
+[6.264752] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg\n'}
+[6.264813] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.265018] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv\n'}
+[6.265081] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail\n'}
+[6.265121] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__type_support.c\n'}
+[6.265261] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__rosidl_typesupport_introspection_c.h\n'}
+[6.265582] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_introspection_c.so\n'}
+[6.266816] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_introspection_c.so" to ""\n'}
+[6.266930] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_c.so\n'}
+[6.268020] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_c.so" to ""\n'}
+[6.268113] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description\n'}
+[6.268166] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv\n'}
+[6.268210] (mower_description) StdoutLine: {'line': b'-- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail\n'}
+[6.268246] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__type_support.cpp\n'}
+[6.268628] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/include/mower_description/mower_description/srv/detail/cutting_motor_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.269054] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_introspection_cpp.so\n'}
+[6.270557] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[6.270640] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_cpp.so\n'}
+[6.272111] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_typesupport_cpp.so" to ""\n'}
+[6.272201] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/pythonpath.sh\n'}
+[6.272438] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/pythonpath.dsv\n'}
+[6.272773] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description-0.0.0-py3.10.egg-info\n'}
+[6.272968] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[6.273295] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[6.273921] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[6.274259] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[6.274685] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description\n'}
+[6.274821] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/libmower_description__rosidl_generator_py.so\n'}
+[6.275148] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.275595] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.276154] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/__init__.py\n'}
+[6.276503] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.277235] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/_mower_description_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.277421] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/_mower_description_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.277645] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv\n'}
+[6.277750] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv/_cutting_motor_control_s.c\n'}
+[6.277984] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv/__init__.py\n'}
+[6.278374] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv/_cutting_motor_control.py\n'}
+[6.278790] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/_mower_description_s.ep.rosidl_typesupport_c.c\n'}
+[6.308853] (-) TimerEvent: {}
+[6.310979] (mower_description) StdoutLine: {'line': b"Listing '/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description'...\n"}
+[6.311131] (mower_description) StdoutLine: {'line': b"Compiling '/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/__init__.py'...\n"}
+[6.311201] (mower_description) StdoutLine: {'line': b"Listing '/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv'...\n"}
+[6.311259] (mower_description) StdoutLine: {'line': b"Compiling '/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv/__init__.py'...\n"}
+[6.311302] (mower_description) StdoutLine: {'line': b"Compiling '/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/srv/_cutting_motor_control.py'...\n"}
+[6.314836] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.315922] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[6.316478] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.317514] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[6.317698] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[6.318708] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/local/lib/python3.10/dist-packages/mower_description/mower_description_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[6.318784] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_generator_py.so\n'}
+[6.319830] (mower_description) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/libmower_description__rosidl_generator_py.so" to ""\n'}
+[6.319952] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/ament_index/resource_index/rust_packages/mower_description\n'}
+[6.320174] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust\n'}
+[6.320251] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/Cargo.toml\n'}
+[6.320501] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/src\n'}
+[6.320618] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/src/srv.rs\n'}
+[6.320944] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/src/lib.rs\n'}
+[6.321220] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/src/srv\n'}
+[6.321332] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/src/srv/rmw.rs\n'}
+[6.321723] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/rust/build.rs\n'}
+[6.321989] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/srv/CuttingMotorControl.idl\n'}
+[6.322215] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/srv/CuttingMotorControl.srv\n'}
+[6.322434] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/srv/CuttingMotorControl_Request.msg\n'}
+[6.322650] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/srv/CuttingMotorControl_Response.msg\n'}
+[6.322900] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/mower_description/cutting_motor_controller.py\n'}
+[6.323158] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/lib/mower_description/gear_marker_publisher.py\n'}
+[6.323471] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/launch\n'}
+[6.323553] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/launch/mower_gazebo.launch.py\n'}
+[6.323879] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/urdf\n'}
+[6.324022] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/urdf/mower.urdf\n'}
+[6.324433] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/worlds\n'}
+[6.324545] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/worlds/room_world.world\n'}
+[6.324919] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/worlds/room_world_open.world\n'}
+[6.325607] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/worlds/mower_world.world\n'}
+[6.325914] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/config\n'}
+[6.325982] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/config/rviz\n'}
+[6.326048] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/config/rviz/mower_gazebo.rviz\n'}
+[6.326403] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/ament_index/resource_index/package_run_dependencies/mower_description\n'}
+[6.326710] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/ament_index/resource_index/parent_prefix_path/mower_description\n'}
+[6.327184] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/ament_prefix_path.sh\n'}
+[6.327341] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/ament_prefix_path.dsv\n'}
+[6.327566] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/path.sh\n'}
+[6.327782] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/environment/path.dsv\n'}
+[6.328046] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/local_setup.bash\n'}
+[6.328310] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/local_setup.sh\n'}
+[6.328470] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/local_setup.zsh\n'}
+[6.328882] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/local_setup.dsv\n'}
+[6.329219] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/package.dsv\n'}
+[6.329575] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/ament_index/resource_index/packages/mower_description\n'}
+[6.329925] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_generator_cExport.cmake\n'}
+[6.330443] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_generator_cExport-noconfig.cmake\n'}
+[6.330755] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[6.331330] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[6.331874] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_generator_cppExport.cmake\n'}
+[6.332322] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[6.332766] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[6.333163] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_introspection_cExport.cmake\n'}
+[6.333591] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[6.333897] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_cExport.cmake\n'}
+[6.334464] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[6.334871] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[6.335347] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[6.335712] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_cppExport.cmake\n'}
+[6.336327] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_description__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[6.336703] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_generator_pyExport.cmake\n'}
+[6.337265] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/export_mower_description__rosidl_generator_pyExport-noconfig.cmake\n'}
+[6.337645] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/rosidl_cmake-extras.cmake\n'}
+[6.337902] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.338354] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[6.338656] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[6.338903] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[6.339229] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[6.339523] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[6.339795] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_descriptionConfig.cmake\n'}
+[6.340035] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/cmake/mower_descriptionConfig-version.cmake\n'}
+[6.340524] (mower_description) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_description/share/mower_description/package.xml\n'}
+[6.343031] (mower_description) CommandEnded: {'returncode': 0}
+[6.363073] (mower_description) JobEnded: {'identifier': 'mower_description', 'rc': 0}
+[6.408951] (-) TimerEvent: {}
+[6.509229] (-) TimerEvent: {}
+[6.609467] (-) TimerEvent: {}
+[6.709684] (-) TimerEvent: {}
+[6.809907] (-) TimerEvent: {}
+[6.910151] (-) TimerEvent: {}
+[7.010391] (-) TimerEvent: {}
+[7.110653] (-) TimerEvent: {}
+[7.210934] (-) TimerEvent: {}
+[7.311175] (-) TimerEvent: {}
+[7.411408] (-) TimerEvent: {}
+[7.511637] (-) TimerEvent: {}
+[7.611893] (-) TimerEvent: {}
+[7.712164] (-) TimerEvent: {}
+[7.812401] (-) TimerEvent: {}
+[7.912642] (-) TimerEvent: {}
+[8.012881] (-) TimerEvent: {}
+[8.113129] (-) TimerEvent: {}
+[8.213443] (-) TimerEvent: {}
+[8.313680] (-) TimerEvent: {}
+[8.413908] (-) TimerEvent: {}
+[8.514135] (-) TimerEvent: {}
+[8.614377] (-) TimerEvent: {}
+[8.714595] (-) TimerEvent: {}
+[8.814839] (-) TimerEvent: {}
+[8.915066] (-) TimerEvent: {}
+[9.015329] (-) TimerEvent: {}
+[9.115597] (-) TimerEvent: {}
+[9.215828] (-) TimerEvent: {}
+[9.316056] (-) TimerEvent: {}
+[9.416305] (-) TimerEvent: {}
+[9.516566] (-) TimerEvent: {}
+[9.616796] (-) TimerEvent: {}
+[9.717064] (-) TimerEvent: {}
+[9.817340] (-) TimerEvent: {}
+[9.917626] (-) TimerEvent: {}
+[10.017968] (-) TimerEvent: {}
+[10.118215] (-) TimerEvent: {}
+[10.218454] (-) TimerEvent: {}
+[10.318794] (-) TimerEvent: {}
+[10.419039] (-) TimerEvent: {}
+[10.519274] (-) TimerEvent: {}
+[10.619523] (-) TimerEvent: {}
+[10.719778] (-) TimerEvent: {}
+[10.819995] (-) TimerEvent: {}
+[10.920279] (-) TimerEvent: {}
+[11.020502] (-) TimerEvent: {}
+[11.120755] (-) TimerEvent: {}
+[11.220990] (-) TimerEvent: {}
+[11.321198] (-) TimerEvent: {}
+[11.421443] (-) TimerEvent: {}
+[11.521650] (-) TimerEvent: {}
+[11.621892] (-) TimerEvent: {}
+[11.722127] (-) TimerEvent: {}
+[11.822375] (-) TimerEvent: {}
+[11.922631] (-) TimerEvent: {}
+[12.022881] (-) TimerEvent: {}
+[12.123190] (-) TimerEvent: {}
+[12.223434] (-) TimerEvent: {}
+[12.314093] (mower_vfh_star) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable vfh_star_node\x1b[0m\n'}
+[12.323543] (-) TimerEvent: {}
+[12.423861] (-) TimerEvent: {}
+[12.524103] (-) TimerEvent: {}
+[12.624407] (-) TimerEvent: {}
+[12.724661] (-) TimerEvent: {}
+[12.824890] (-) TimerEvent: {}
+[12.909853] (mower_vfh_star) StdoutLine: {'line': b'[100%] Built target vfh_star_node\n'}
+[12.923351] (mower_vfh_star) CommandEnded: {'returncode': 0}
+[12.924444] (mower_vfh_star) JobProgress: {'identifier': 'mower_vfh_star', 'progress': 'install'}
+[12.924691] (mower_vfh_star) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star'], 'cwd': '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'q'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/q'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2990'), ('BUNDLED_DEBUGPY_PATH', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('https_proxy', 'http://127.0.0.1:7897/'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'q'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'q'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/q/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/q/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/q/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/HF-N-L-001687:@/tmp/.ICE-unix/2990,unix/HF-N-L-001687:/tmp/.ICE-unix/2990'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/e71bff1c_0cb2_4107_b683_8e91465ed3b2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/q/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5ce1918c7185fe86.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/q/.config/Code/User/workspaceStorage/34ab76f715a089c2f6dccacaa7a3c971/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-c749aba638.sock'), ('GNOME_TERMINAL_SERVICE', ':1.274'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '27'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('CLUTTER_IM_MODULE', 'xim'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=4463267c2a0b0e529c7737ab69fa92df'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.925750] (-) TimerEvent: {}
+[12.933410] (mower_vfh_star) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.933610] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/lib/mower_vfh_star/vfh_star_node\n'}
+[12.943812] (mower_vfh_star) StdoutLine: {'line': b'-- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/lib/mower_vfh_star/vfh_star_node" to ""\n'}
+[12.944071] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/launch\n'}
+[12.944195] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/launch/mower_vfh_star_gazebo.launch.py\n'}
+[12.944639] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/config\n'}
+[12.944806] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/config/vfh_star.yaml\n'}
+[12.945885] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/ament_index/resource_index/package_run_dependencies/mower_vfh_star\n'}
+[12.946737] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/ament_index/resource_index/parent_prefix_path/mower_vfh_star\n'}
+[12.947101] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/ament_prefix_path.sh\n'}
+[12.947324] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/ament_prefix_path.dsv\n'}
+[12.947670] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/path.sh\n'}
+[12.947967] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/path.dsv\n'}
+[12.948262] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.bash\n'}
+[12.948805] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.sh\n'}
+[12.949025] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.zsh\n'}
+[12.949486] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.dsv\n'}
+[12.949966] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/package.dsv\n'}
+[12.950437] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/ament_index/resource_index/packages/mower_vfh_star\n'}
+[12.950986] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/cmake/mower_vfh_starConfig.cmake\n'}
+[12.951612] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/cmake/mower_vfh_starConfig-version.cmake\n'}
+[12.951908] (mower_vfh_star) StdoutLine: {'line': b'-- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/package.xml\n'}
+[12.953538] (mower_vfh_star) CommandEnded: {'returncode': 0}
+[12.962806] (mower_vfh_star) JobEnded: {'identifier': 'mower_vfh_star', 'rc': 0}
+[12.963290] (-) EventReactorShutdown: {}
