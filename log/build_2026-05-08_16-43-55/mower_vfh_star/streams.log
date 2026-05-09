@@ -1,0 +1,30 @@
+[0.011s] Invoking command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star -- -j24 -l24
+[0.062s] [35m[1mConsolidate compiler generated dependencies of target vfh_star_node[0m
+[0.089s] [ 50%] [32mBuilding CXX object CMakeFiles/vfh_star_node.dir/src/vfh_star_node.cpp.o[0m
+[10.076s] [100%] [32m[1mLinking CXX executable vfh_star_node[0m
+[10.687s] [100%] Built target vfh_star_node
+[10.698s] Invoked command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star -- -j24 -l24
+[10.708s] Invoking command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star
+[10.715s] -- Install configuration: ""
+[10.717s] -- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/lib/mower_vfh_star/vfh_star_node
+[10.729s] -- Set runtime path of "/home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/lib/mower_vfh_star/vfh_star_node" to ""
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/launch
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/launch/mower_vfh_star_gazebo.launch.py
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/config
+[10.730s] -- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/config/vfh_star.yaml
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/ament_index/resource_index/package_run_dependencies/mower_vfh_star
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/ament_index/resource_index/parent_prefix_path/mower_vfh_star
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/ament_prefix_path.sh
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/ament_prefix_path.dsv
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/path.sh
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/environment/path.dsv
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.bash
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.sh
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.zsh
+[10.730s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/local_setup.dsv
+[10.731s] -- Installing: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/package.dsv
+[10.731s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/ament_index/resource_index/packages/mower_vfh_star
+[10.731s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/cmake/mower_vfh_starConfig.cmake
+[10.731s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/cmake/mower_vfh_starConfig-version.cmake
+[10.731s] -- Up-to-date: /home/q/Algorithm_research/VFH_star_ws/install/mower_vfh_star/share/mower_vfh_star/package.xml
+[10.733s] Invoked command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star

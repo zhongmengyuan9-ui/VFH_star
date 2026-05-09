@@ -18,6 +18,8 @@ vfh_star_node:
     # Lower threshold + lower distance power makes obstacles enter the blocked
     # histogram earlier instead of only near the robot.
     histogram_threshold: 0.32
+    histogram_low_threshold: 0.28
+    histogram_high_threshold: 0.36
     histogram_distance_power: 0.70
     min_valley_width: 3
     influence_distance: 3.2

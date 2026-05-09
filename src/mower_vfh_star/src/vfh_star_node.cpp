@@ -57,6 +57,12 @@ public:
     laser_y_offset_ = declare_parameter<double>("laser_y_offset", 0.0);  // laser_y_offset：激光雷达相对 base_link 的 y 方向安装偏移，单位为米
     sector_count_ = declare_parameter<int>("sector_count", 72);  // sector_count：极坐标直方图扇区数量
     histogram_threshold_ = declare_parameter<double>("histogram_threshold", 0.42);  // histogram_threshold：判断扇区是否被障碍物占用的直方图阈值
+    histogram_low_threshold_ = declare_parameter<double>(
+      "histogram_low_threshold",
+      std::max(0.05, histogram_threshold_ - 0.06));  // histogram_low_threshold：扇区由占用恢复为空闲的低阈值
+    histogram_high_threshold_ = declare_parameter<double>(
+      "histogram_high_threshold",
+      histogram_threshold_ + 0.06);  // histogram_high_threshold：扇区由空闲切换为占用的高阈值
     min_valley_width_ = declare_parameter<int>("min_valley_width", 2);  // min_valley_width：可通行谷区需要满足的最小连续扇区宽度
     influence_distance_ = declare_parameter<double>("influence_distance", 3.0);  // influence_distance：障碍物对直方图产生影响的最大距离，单位为米
     laser_min_range_ = declare_parameter<double>("laser_min_range", 0.20);  // laser_min_range：参与避障计算的最小激光有效距离，单位为米
@@ -119,6 +125,9 @@ public:
     }
     trajectory_check_distance_ = std::max(trajectory_check_distance_, lookahead_step_distance_);
     histogram_distance_power_ = clampValue(histogram_distance_power_, 0.35, 2.0);
+    histogram_low_threshold_ = std::max(0.0, histogram_low_threshold_);
+    histogram_high_threshold_ = std::max(histogram_low_threshold_, histogram_high_threshold_);
+    histogram_threshold_ = 0.5 * (histogram_low_threshold_ + histogram_high_threshold_);
     selected_angle_filter_gain_ = clampValue(selected_angle_filter_gain_, 0.0, 1.0);
     angular_velocity_filter_gain_ = clampValue(angular_velocity_filter_gain_, 0.0, 1.0);
     linear_velocity_filter_gain_ = clampValue(linear_velocity_filter_gain_, 0.0, 1.0);
@@ -386,6 +395,8 @@ private:
 
     // 收到新目标后清空上一任务的转向记忆，避免旧方向影响新目标。
     have_last_selected_world_heading_ = false;
+    have_last_binary_histogram_ = false;
+    last_binary_histogram_.clear();
     last_cmd_linear_x_ = 0.0;
     last_cmd_angular_z_ = 0.0;
 
@@ -787,14 +798,43 @@ private:
     return out;
   }
 
-  // 从直方图中找出低于阈值的连续空闲谷区。
-  std::vector<Interval> findFreeIntervals(const std::vector<double> & histogram) const
+  // 将连续值直方图转换为双阈值/滞回式二值直方图。
+  // false 表示空闲扇区，true 表示被障碍物占用。
+  std::vector<bool> buildBinaryHistogram(
+    const std::vector<double> & histogram,
+    const std::vector<bool> * previous_binary_histogram = nullptr) const
+  {
+    std::vector<bool> binary_histogram(static_cast<std::size_t>(sector_count_), false);
+    const bool can_use_previous =
+      previous_binary_histogram != nullptr &&
+      previous_binary_histogram->size() == static_cast<std::size_t>(sector_count_);
+
+    for (int i = 0; i < sector_count_; ++i) {
+      const double value = histogram[static_cast<std::size_t>(i)];
+
+      if (value >= histogram_high_threshold_) {
+        binary_histogram[static_cast<std::size_t>(i)] = true;
+      } else if (value <= histogram_low_threshold_) {
+        binary_histogram[static_cast<std::size_t>(i)] = false;
+      } else if (can_use_previous) {
+        binary_histogram[static_cast<std::size_t>(i)] =
+          (*previous_binary_histogram)[static_cast<std::size_t>(i)];
+      } else {
+        binary_histogram[static_cast<std::size_t>(i)] =
+          value >= histogram_threshold_;
+      }
+    }
+
+    return binary_histogram;
+  }
+
+  // 从二值直方图中找出连续空闲谷区。
+  std::vector<Interval> findFreeIntervals(const std::vector<bool> & binary_histogram) const
   {
     std::vector<bool> free(static_cast<std::size_t>(sector_count_), false);
     int free_count = 0;
     for (int i = 0; i < sector_count_; ++i) {
-      free[static_cast<std::size_t>(i)] =
-        histogram[static_cast<std::size_t>(i)] < histogram_threshold_;
+      free[static_cast<std::size_t>(i)] = !binary_histogram[static_cast<std::size_t>(i)];
       if (free[static_cast<std::size_t>(i)]) {
         ++free_count;
       }
@@ -856,11 +896,11 @@ private:
 
   // 根据空闲谷区和期望目标方向生成候选转向角。
   std::vector<double> generateCandidateAngles(
-    const std::vector<double> & histogram,
+    const std::vector<bool> & binary_histogram,
     double preferred_relative_angle) const
   {
     std::vector<double> candidates;
-    const std::vector<Interval> intervals = findFreeIntervals(histogram);
+    const std::vector<Interval> intervals = findFreeIntervals(binary_histogram);
     const int preferred_sector = angleToSector(preferred_relative_angle);
 
     for (const auto & interval : intervals) {
@@ -1006,6 +1046,7 @@ private:
     double pose_y = 0.0;
     double pose_yaw = 0.0;
     double previous_heading = selected_alpha;
+    std::vector<bool> previous_binary_histogram;
 
     for (int level = 0; level < lookahead_depth_; ++level) {
       const double distance_to_goal = std::hypot(goal_x - pose_x, goal_y - pose_y);
@@ -1015,13 +1056,16 @@ private:
 
       const double target_heading = std::atan2(goal_y - pose_y, goal_x - pose_x);
       const double preferred_relative = normalizeAngle(target_heading - pose_yaw);
+      const std::vector<double> histogram = buildHistogram(obstacles, pose_x, pose_y, pose_yaw);
+      const std::vector<bool> binary_histogram = buildBinaryHistogram(
+        histogram,
+        previous_binary_histogram.empty() ? nullptr : &previous_binary_histogram);
 
       std::vector<double> candidates;
       if (level == 0) {
         candidates.push_back(normalizeAngle(selected_alpha));
       } else {
-        const std::vector<double> histogram = buildHistogram(obstacles, pose_x, pose_y, pose_yaw);
-        candidates = generateCandidateAngles(histogram, preferred_relative);
+        candidates = generateCandidateAngles(binary_histogram, preferred_relative);
       }
 
       if (candidates.empty()) {
@@ -1086,6 +1130,7 @@ private:
             next_y,
             new_heading,
             new_heading,
+            binary_histogram,
             remaining_depth);
         }
 
@@ -1112,6 +1157,7 @@ private:
       pose_y = best_next_y;
       previous_heading = best_heading;
       pose_yaw = best_heading;
+      previous_binary_histogram = binary_histogram;
     }
 
     if (path.size() < 2U) {
@@ -1226,6 +1272,7 @@ private:
     double pose_y,
     double pose_yaw,
     double previous_heading,
+    const std::vector<bool> & previous_binary_histogram,
     int depth) const
   {
     if (depth <= 0) {
@@ -1240,7 +1287,9 @@ private:
     const double target_heading = std::atan2(goal_y - pose_y, goal_x - pose_x);
     const double preferred_relative = normalizeAngle(target_heading - pose_yaw);
     const std::vector<double> histogram = buildHistogram(obstacles, pose_x, pose_y, pose_yaw);
-    const std::vector<double> candidates = generateCandidateAngles(histogram, preferred_relative);
+    const std::vector<bool> binary_histogram = buildBinaryHistogram(
+      histogram, &previous_binary_histogram);
+    const std::vector<double> candidates = generateCandidateAngles(binary_histogram, preferred_relative);
 
     if (candidates.empty()) {
       return kInf;
@@ -1298,6 +1347,7 @@ private:
         next_y,
         new_heading,
         new_heading,
+        binary_histogram,
         depth - 1);
 
       if (cost < best) {
@@ -1336,7 +1386,12 @@ private:
       normalizeAngle(previous_heading_world - robot_yaw);
 
     const std::vector<double> histogram = buildHistogram(obstacles, 0.0, 0.0, 0.0);
-    const std::vector<double> candidates = generateCandidateAngles(histogram, target_heading);
+    const std::vector<bool> binary_histogram = buildBinaryHistogram(
+      histogram,
+      have_last_binary_histogram_ ? &last_binary_histogram_ : nullptr);
+    const std::vector<double> candidates = generateCandidateAngles(binary_histogram, target_heading);
+    last_binary_histogram_ = binary_histogram;
+    have_last_binary_histogram_ = true;
 
     if (candidates.empty()) {
       return false;
@@ -1404,6 +1459,7 @@ private:
           next_y,
           new_heading,
           new_heading,
+          binary_histogram,
           lookahead_depth_ - 1);
       }
 
@@ -1634,6 +1690,8 @@ private:
   // VFH* 直方图与候选方向生成参数。
   int sector_count_;
   double histogram_threshold_;
+  double histogram_low_threshold_;
+  double histogram_high_threshold_;
   int min_valley_width_;
   double influence_distance_;
   double laser_min_range_;
@@ -1707,6 +1765,8 @@ private:
 
   double last_selected_world_heading_{0.0};
   bool have_last_selected_world_heading_{false};
+  std::vector<bool> last_binary_histogram_;
+  bool have_last_binary_histogram_{false};
   double last_cmd_linear_x_{0.0};
   double last_cmd_angular_z_{0.0};
   std::vector<geometry_msgs::msg::Point> last_planned_path_;

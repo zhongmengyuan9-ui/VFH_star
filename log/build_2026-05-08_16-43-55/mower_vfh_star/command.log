@@ -1,0 +1,4 @@
+Invoking command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star -- -j24 -l24
+Invoked command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star -- -j24 -l24
+Invoking command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star
+Invoked command in '/home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/q/Algorithm_research/VFH_star_ws/build/mower_vfh_star
